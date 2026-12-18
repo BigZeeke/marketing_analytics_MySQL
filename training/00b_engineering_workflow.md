@@ -59,7 +59,7 @@ Before writing a single line of SQL, answer these questions by talking to the st
 | Which email campaigns are improving? | Email team | Per send | One row per email campaign |
 | Where are website visitors dropping off? | Growth team | Weekly | One row per session |
 
-> 📊 **MARKETING NUGGET** — At VCA this is the conversation you have with the contact center leadership before building a single notebook cell. "What do you look at every Monday morning and what takes you the longest to produce?" That answer is your build list. Every object you create should map back to a specific question on that list. If you cannot name the business question an object answers, question whether it needs to exist.
+> 📊 **MARKETING NUGGET** — This is the conversation you have with the contact center leadership before building a single notebook cell. "What do you look at every Monday morning and what takes you the longest to produce?" That answer is your build list. Every object you create should map back to a specific question on that list. If you cannot name the business question an object answers, question whether it needs to exist.
 
 **Deliverable from Step 1:** A ranked list of business questions. Not a schema. Not a query. A list.
 
