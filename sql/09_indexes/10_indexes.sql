@@ -1,7 +1,7 @@
 -- ============================================================
 -- MARKETING ANALYTICS PORTFOLIO PROJECT
 -- File: 10_indexes.sql
--- Description: Strategic index design for all 25 tables.
+-- Description: Strategic index design for the marketing analytics schema.
 --              Covers single-column, composite, covering, and
 --              prefix indexes with EXPLAIN ANALYZE examples
 --              showing before/after performance impact.

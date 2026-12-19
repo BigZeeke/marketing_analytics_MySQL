@@ -1,6 +1,6 @@
 # Marketing Analytics SQL — Training Curriculum & Production Database
 
-A self-paced SQL training course for marketing analysts — built from scratch on a production-grade 25-table database. 12 modules · 11 hours of structured learning · every query tied to a real CMO business question.
+A self-paced SQL training course for marketing analysts — built from scratch on a production-grade 30-table database. 12 modules · 11 hours of structured learning · every query tied to a real CMO business question.
 
 > Built by someone who understands both sides: the SQL that powers the analysis, and the business meeting where the results get presented.
 
@@ -204,7 +204,7 @@ marketing_analytics_MySQL/
 
 | Step | File | Description |
 |---|---|---|
-| 1 | `01_create_schema.sql` | Creates schema and all 25 tables |
+| 1 | `01_create_schema.sql` | Creates schema and all 30 tables |
 | 2 | `02_data_core.sql` | Loads products, customers, campaigns, leads, orders |
 | 3 | `03_data_channels.sql` | Loads SEO, PPC, email, GTM, content, audiences, A/B tests |
 | 4 | `04_views.sql` | Creates 10 reporting views |
@@ -225,14 +225,6 @@ marketing_analytics_MySQL/
 - MySQL 8.0+ (window functions require 8.0)
 - MySQL Workbench or any MySQL client
 - ~5 minutes to run all 11 files in order
-
----
-
-## Related Project
-
-This schema is the foundation for the **[Marketing Analytics Assistant](https://github.com/BigZeeke/marketing_analytics_assistant)** — a live NL-to-SQL chat app that queries a migrated version of this schema on Databricks.
-
-**[→ Try the Live Demo](https://marketing-analytics-assistant.streamlit.app)**
 
 ---
 

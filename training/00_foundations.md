@@ -9,7 +9,7 @@
 
 ## What You Will Learn
 
-- How the 25-table schema is organized and why it was designed that way
+- How the 30-table schema is organized and why it was designed that way
 - How to navigate an unfamiliar database like a professional
 - The five core tables every marketing analytics query touches
 - How to read and interpret query execution plans
