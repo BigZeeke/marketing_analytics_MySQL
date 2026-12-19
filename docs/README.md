@@ -8,7 +8,7 @@ A production-grade SQL portfolio project demonstrating advanced analytics across
 
 This project models a fictional B2B marketing software company running campaigns across six channels (Email, Paid Search, Social, Organic, Display, Referral) over two full years (2023–2024). The database supports year-over-year comparison, full-funnel attribution, campaign optimization analysis, and executive-level reporting.
 
-**25 tables | 3,000+ rows | 11 SQL files | 10 digital marketing topics**
+**30 tables | 3,000+ rows | 11 SQL files | 10 digital marketing topics**
 
 ---
 
@@ -19,7 +19,7 @@ marketing_analytics_portfolio/
 │
 ├── sql/
 │   ├── 01_schema/
-│   │   └── 01_create_schema.sql       # All 25 table definitions with FK constraints
+│   │   └── 01_create_schema.sql       # All 30 table definitions with FK constraints
 │   │
 │   ├── 02_data/
 │   │   ├── 02_data_core.sql           # Products, customers, campaigns, leads, orders
@@ -44,7 +44,7 @@ marketing_analytics_portfolio/
 │   │   └── 09_ctes_subqueries.sql     # 11 CTE and subquery analyses (attribution, A/B lift, funnel)
 │   │
 │   ├── 09_indexes/
-│   │   └── 10_indexes.sql             # Strategic index design + EXPLAIN examples for all 25 tables
+│   │   └── 10_indexes.sql             # Strategic index design + EXPLAIN examples
 │   │
 │   └── 10_analysis/
 │       └── 11_analysis.sql            # 10 production analytical queries — one per marketing topic
@@ -61,7 +61,7 @@ Execute files in numbered order. Each file depends on the previous.
 
 | Step | File                       | Description                                                            |
 | ---- | -------------------------- | ---------------------------------------------------------------------- |
-| 1    | `01_create_schema.sql`     | Creates the `marketing_analytics` schema and all 25 tables             |
+| 1    | `01_create_schema.sql`     | Creates the `marketing_analytics` schema and all 30 tables             |
 | 2    | `02_data_core.sql`         | Loads products, customers, campaigns, leads, orders, payments          |
 | 3    | `03_data_channels.sql`     | Loads SEO, PPC, email, GTM, content, audiences, A/B tests, web, trends |
 | 4    | `04_views.sql`             | Creates 10 reporting views                                             |
@@ -153,7 +153,7 @@ The ../training/ path works because your README.md lives inside docs/ — you ne
 
 ### Performance Engineering
 
-- **Index Strategy** — Single-column, composite, covering, and prefix indexes across all 25 tables
+- **Index Strategy** — Single-column, composite, covering, and prefix indexes
 - **Query Optimization** — `EXPLAIN` examples showing index usage vs full table scan
 - **Anti-patterns avoided** — Functions on indexed columns in `WHERE`, leading wildcards, non-sargable predicates
 

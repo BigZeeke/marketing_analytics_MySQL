@@ -1,7 +1,7 @@
 -- ============================================================
 -- MARKETING ANALYTICS PORTFOLIO PROJECT
 -- File: 01_create_schema.sql
--- Description: Full schema for all 25 tables covering SEO,
+-- Description: Full schema for all 30 tables covering SEO,
 --              PPC, Email, GTM, Content, Audience, AB Testing,
 --              Website Analytics, and Trends tracking
 -- Run Order: 1 of 10
